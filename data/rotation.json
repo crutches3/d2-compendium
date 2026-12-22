@@ -90,7 +90,7 @@
 "Null Composure",
 "Lotus-Eater"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Crota's End",
 "Vault of Glass"
@@ -199,7 +199,7 @@
 "Lotus-Eater",
 "Whatchamacallit"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Crota's End",
 "Deep Stone Crypt"
@@ -305,7 +305,7 @@
 "Ouster Engine",
 "D.F.A."
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Root of Nightmares",
 "Deep Stone Crypt"
@@ -413,7 +413,7 @@
 "Adored",
 "Adored"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Root of Nightmares",
 "Garden of Salvation"
@@ -519,7 +519,7 @@
 "The Slammer",
 "Null Composure"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "King's Fall",
 "Garden of Salvation"
@@ -626,7 +626,7 @@
 "Whatchamacallit",
 "Mint Retrograde"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "King's Fall",
 "Last Wish"
@@ -734,7 +734,7 @@
 "Mint Retrograde",
 "The Slammer"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Vow of the Disciple",
 "Last Wish"
@@ -840,7 +840,7 @@
 "D.F.A.",
 "Salvager's Salvo"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Salvation's Edge",
 "Vow of the Disciple"
@@ -947,7 +947,7 @@
 "Salvager's Salvo",
 "The Hothead"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Salvation's Edge",
 "Vault of Glass"
@@ -1053,7 +1053,7 @@
 "The Palindrome",
 "Ouster Engine"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Crota's End",
 "Vault of Glass"
@@ -1160,7 +1160,7 @@
 "The Hothead",
 "The Palindrome"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Crota's End",
 "Deep Stone Crypt"
@@ -1268,7 +1268,7 @@
 "Null Composure",
 "Lotus-Eater"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Root of Nightmares",
 "Deep Stone Crypt"
@@ -1375,7 +1375,7 @@
 "Lotus-Eater",
 "Whatchamacallit"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Root of Nightmares",
 "Garden of Salvation"
@@ -1482,7 +1482,7 @@
 "Ouster Engine",
 "D.F.A."
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "King's Fall",
 "Garden of Salvation"
@@ -1589,7 +1589,7 @@
 "Adored",
 "Adored"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "King's Fall",
 "Last Wish"
@@ -1695,7 +1695,7 @@
 "The Slammer",
 "Null Composure"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Vow of the Disciple",
 "Last Wish"
@@ -1803,7 +1803,7 @@
 "Whatchamacallit",
 "Mint Retrograde"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Salvation's Edge",
 "Vow of the Disciple"
@@ -1909,7 +1909,7 @@
 "Mint Retrograde",
 "The Slammer"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Salvation's Edge",
 "Vault of Glass"
@@ -2016,7 +2016,7 @@
 "D.F.A.",
 "Salvager's Salvo"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Crota's End",
 "Vault of Glass"
@@ -2123,7 +2123,7 @@
 "Salvager's Salvo",
 "The Hothead"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup B",
 "raids": [
 "Crota's End",
 "Deep Stone Crypt"
@@ -2229,7 +2229,7 @@
 "The Palindrome",
 "Ouster Engine"
 ],
-"pvp": "Iron Banner",
+"pvp": "Iron Banner\nGroup A",
 "raids": [
 "Root of Nightmares",
 "Deep Stone Crypt"
